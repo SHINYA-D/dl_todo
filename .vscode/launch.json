@@ -1,0 +1,41 @@
+{
+  // VS Code の「実行とデバッグ」から選べる起動構成。
+  // 実行する端末は、VS Code 右下のステータスバーで選んだ端末になる。
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // エミュレータ / シミュレータ用。
+      // 接続先 API は lib/config/api_config.dart で自動で切り替わる
+      //   Android エミュレータ → http://10.0.2.2:8080
+      //   iOS シミュレータ / Web → http://localhost:8080
+      "name": "dl_todo",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      // 実機用（Debug）。
+      // 実機からは localhost に届かないため、API サーバーを動かしている PC の IP を指定する。
+      //   1. YOUR_PC_IP を PC の IP アドレスに書き換える（例: 192.168.0.10）
+      //      macOS: ターミナルで `ipconfig getifaddr en0` を実行すると確認できる
+      //   2. PC と実機を同じ Wi-Fi に接続しておく
+      // 端末を固定したい場合は "deviceId" を追加する（ID は `flutter devices` で確認できる）。
+      "name": "dl_todo (実機)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": ["--dart-define=API_BASE_URL=http://YOUR_PC_IP:8080"]
+    },
+    {
+      // 実機用（Profile）。DevTools でジャンクを計測するときに使う。
+      // 計測は Debug ではなく Profile モードで行うこと（Debug は遅く、正しく計測できない）。
+      // YOUR_PC_IP の書き換えは上の「dl_todo (実機)」と同じ。
+      "name": "dl_todo (実機 Profile)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "profile",
+      "toolArgs": ["--dart-define=API_BASE_URL=http://YOUR_PC_IP:8080"]
+    }
+  ]
+}

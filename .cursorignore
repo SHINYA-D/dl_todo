@@ -1,0 +1,74 @@
+# Cursor IDE ignore file
+# このファイルに記述されたパターンは、Cursorの検索やインデックスから除外されます
+
+# Flutter/Dart ビルド成果物
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub/
+**/.pub-cache/
+**/doc/api/
+
+# プラットフォーム固有の生成ファイル
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/ephemeral/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/macos/Flutter/ephemeral/
+**/android/.gradle/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/.idea/
+**/android/local.properties
+**/android/app/build/
+**/android/build/
+**/android/.cxx/
+
+# IDE設定ファイル
+**/.idea/
+**/.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ログファイル
+*.log
+*.swp
+*.swo
+*~
+
+# OS固有ファイル
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 一時ファイル
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# 依存関係（必要に応じて）
+# node_modules/
+# .pub-cache/
+
+# シンボル化関連
+app.*.symbols
+app.*.map.json
+
+# その他の一時ファイル
+.history/
+.atom/
+.buildlog/
+.svn/
+migrate_working_dir/
+
+# 保護したいファイル（Cursorの検索やインデックスから除外）
